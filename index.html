@@ -1,7 +1,139 @@
 <!doctype html>
 <html lang="en">
+<head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Hikelore</title>
-<p>Hikelore — coming soon.</p>
+<title>Hikelore: Trek &amp; Hike Journal for Android</title>
+<meta name="description" content="Your treks and hikes, stage by stage. An offline journal for Android. No account, no ads. Free early access.">
+<!-- Add back "built from your own photos" when create-from-photos is in the release build. -->
+<link rel="canonical" href="https://mige.github.io/hikelore-site/">
+<link rel="alternate" hreflang="en" href="https://mige.github.io/hikelore-site/">
+<link rel="alternate" hreflang="cs" href="https://mige.github.io/hikelore-site/cs/">
+<link rel="alternate" hreflang="x-default" href="https://mige.github.io/hikelore-site/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Hikelore">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="cs_CZ">
+<meta property="og:url" content="https://mige.github.io/hikelore-site/">
+<meta property="og:title" content="Hikelore: Trek &amp; Hike Journal for Android">
+<meta property="og:description" content="Your treks and hikes, stage by stage. An offline journal for Android. No account, no ads. Free early access.">
+<meta property="og:image" content="https://mige.github.io/hikelore-site/img/og_en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Hikelore: Your treks, stage by stage. A phone shows a trek with four stages.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f9e4be">
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="img/icon-192.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preload" href="fonts/fraunces-600.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="main">
+<div class="hero">
+  <header class="wrap top">
+    <a class="brand" href="./"><img src="img/icon-192.png" alt="" width="40" height="40">Hikelore</a>
+    <a class="lang" href="cs/" hreflang="cs" lang="cs">Čeština</a>
+  </header>
+  <div class="wrap hero-grid">
+    <div>
+      <h1>Your treks, stage by stage.</h1>
+      <!-- Subhead with photos, when create-from-photos is in the release build:
+      <p class="subhead">Hikelore is an offline journal for long walks. Built from your own photos, kept on your phone.</p>
+      -->
+      <p class="subhead">Hikelore is an offline journal for long walks. Kept on your phone.</p>
+      <p class="note"><span>Free early access · Android only</span></p>
+      <p class="soon" aria-label="Coming soon to Google Play">Coming soon</p>
+      <!-- When the Play listing is public, replace the line above with the official badge:
+      <a href="PLAY_LISTING_URL"><img src="img/google-play-badge-en.png" alt="Get it on Google Play" height="80"></a>
+      -->
+    </div>
+    <div class="phone">
+      <img src="img/trek_en.jpg" width="824" height="1830" alt="The Hikelore app showing the Fisherman's Trail trek: a cover photo, 75 km, 1390 m elevation gain, 22 h 10 min over 4 days, and the list of its stages.">
+    </div>
+  </div>
+  <svg class="ridges" viewBox="0 0 1200 240" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+    <circle cx="700" cy="120" r="56" fill="#f2b84b"/>
+    <path fill="#bfd6c6" d="M0 120 L180 40 L380 120 L560 30 L760 110 L980 20 L1200 90 V240 H0Z"/>
+    <path fill="#8fbfa2" d="M0 160 L220 80 L420 150 L640 70 L860 150 L1060 80 L1200 120 V240 H0Z"/>
+    <path fill="#2e6b4f" d="M0 200 L260 130 L520 190 L760 120 L1000 190 L1200 150 V240 H0Z"/>
+    <path fill="#1e4535" d="M0 230 L300 190 L620 225 L900 185 L1200 215 V240 H0Z"/>
+  </svg>
+</div>
+
+<section class="wrap" aria-label="Features">
+  <div class="cards">
+    <article class="card">
+      <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="19" r="2.2"/><circle cx="18" cy="5" r="2.2"/><path d="M8.2 19H15a3 3 0 0 0 0-6H9a3 3 0 0 1 0-6h6.8"/></svg></span>
+      <h2>Every trek, every stage.</h2>
+      <p>Add a trek, split it into stages and keep a page for each day: distance, ascent, time, notes and photos.</p>
+    </article>
+    <!-- Block 2, when create-from-photos is in the release build:
+    <article class="card">
+      <h2>Built from the photos you already took.</h2>
+      <p>Pick the photos of your walk. Hikelore groups them by day and place into stages. No tracking while you walk, no battery drain.</p>
+    </article>
+    -->
+    <!-- Block 3, when the trek map is in the release build:
+    <article class="card">
+      <h2>See where you walked.</h2>
+      <p>Your trek on a map, with the points where your photos were taken. The map background needs an internet connection; your journal does not.</p>
+    </article>
+    -->
+    <!-- Block 4, when the share image is in the release build:
+    <article class="card">
+      <h2>Share your trek.</h2>
+      <p>Make an image of your trek and send it to friends.</p>
+    </article>
+    -->
+    <!-- When known-trek recognition is in the release build:
+    <article class="card">
+      <h2>Famous routes are built in.</h2>
+      <p>Hikelore recognises well-known treks and offers their name.</p>
+    </article>
+    -->
+    <article class="card alt">
+      <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4"/><path d="M12 10v7M9 14l3 3 3-3"/></svg></span>
+      <h2>No account. Free backup to a file.</h2>
+      <p>Save your whole journal, photos included, to one file and restore it on a new phone.</p>
+    </article>
+  </div>
+</section>
+
+<section class="wrap faq" aria-labelledby="faq">
+  <p class="early">Hikelore is in free early access. All features are free. Android only for now.</p>
+  <h2 id="faq">Questions</h2>
+  <h3>Is it free?</h3>
+  <p>Yes. Early access is free and has no ads. All features are free during early access.</p>
+  <h3>Does it need internet or an account?</h3>
+  <p>No. There is no account, and your journal and stages work offline.</p>
+  <!-- When the trek map is in the release build, use:
+  <p>No account. Your journal, stages and route lines work offline. Only the map background needs a connection.</p>
+  -->
+  <h3>Where are my data?</h3>
+  <p>On your phone. There is no account and no server of ours, and Hikelore collects no data. Photos stay on your phone. Back up to a file you choose.</p>
+  <!-- When create-from-photos is in the release build, add after "Photos stay on your phone;": the app reads their date and place on the device only. -->
+  <h3>Is there an iPhone version?</h3>
+  <p>Not yet. Hikelore is Android only for now.</p>
+  <!-- When known-trek recognition is in the release build:
+  <h3>Which treks does it know?</h3>
+  <p>Camino Francés, Camino Portugués (Central, from Porto), Fishermen's Trail (Rota Vicentina), Tour du Mont Blanc, West Highland Way, GR20 (Corsica), Alta Via 1 (Dolomites), Laugavegur, Kungsleden, Lycian Way, Hadrian's Wall Path, Way of the Heroes of the SNP and Via Czechia, Northern Trail. More will follow in updates. You can add any other trek by hand.</p>
+  -->
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><a href="privacy.html">Privacy policy</a></p>
+    <!-- When trek data is in the release build:
+    <p>Trek routes © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> (ODbL). <a href="data/">Trek data</a></p>
+    -->
+    <!-- Together with the Google Play badge:
+    <p>Google Play and the Google Play logo are trademarks of Google LLC.</p>
+    -->
+    <p>Hikelore is made by NullHands.</p>
+  </div>
+</footer>
+</body>
 </html>
