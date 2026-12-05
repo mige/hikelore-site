@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Open data – Hikelore</title>
+<style>
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.55; color: #1d2b22; background: #fbf8f1; margin: 0; }
+  main { max-width: 42rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+  h1 { font-size: 1.8rem; margin-bottom: .25rem; }
+  h2 { font-size: 1.15rem; margin-top: 1.8rem; }
+  .muted { color: #55625a; }
+  a { color: #2f5d3a; }
+  code { font-size: .95em; }
+</style>
+</head>
+<body>
+<main>
+<h1>Open data in Hikelore</h1>
+<p class="muted">Last updated: 5 December 2026</p>
+
+<h2>Trek routes</h2>
+<p>The Hikelore app recognises well-known long-distance treks from the location of your photos or a GPX file. To do so, the app contains simplified route lines of these treks.</p>
+<p><a href="treks_v1_routes.json">treks_v1_routes.json</a> (version 1, 13 treks, JSON). The lines are encoded polylines (precision 5, latitude/longitude), simplified with a 25 m tolerance.</p>
+<p>Trek routes © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>. This file is a derived database of OpenStreetMap data. It is made available under the <a href="https://opendatacommons.org/licenses/odbl/1-0/">Open Database License (ODbL) 1.0</a>. You may copy, share and adapt it under the terms of that licence.</p>
+<p>The file contains only OpenStreetMap data (route lines, OSM names and relation ids) and values computed from it (length, bounding box). The trek names, descriptions and other texts shown in the app are not part of it.</p>
+
+<h2>Peaks</h2>
+<p>Built-in peaks and peak lists come from <a href="https://www.wikidata.org">Wikidata</a> (CC0 1.0).</p>
+</main>
+</body>
+</html>
