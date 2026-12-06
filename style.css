@@ -1,0 +1,85 @@
+/* Hikelore landing page. Golden hour tokens from the app (lib/app/theme.dart, light). */
+@font-face { font-family: "Fraunces"; src: url("fonts/fraunces-600.ttf") format("truetype"); font-weight: 600; font-display: swap; }
+@font-face { font-family: "Inter"; src: url("fonts/inter-400.ttf") format("truetype"); font-weight: 400; font-display: swap; }
+
+:root {
+  --bg: #f4f1e8;
+  --card: #fffcf5;
+  --sky: #f9e4be;
+  --primary: #2e6b4f;
+  --primary-soft: #ddebe1;
+  --accent: #f2b84b;
+  --accent-soft: #fce9c4;
+  --ink: #1b2b23;
+  --muted: #56615b;
+  --outline: #e2dccb;
+  --ridge-1: #bfd6c6;
+  --ridge-2: #8fbfa2;
+  --ridge-3: #2e6b4f;
+  --ridge-4: #1e4535;
+  --radius-card: 24px;
+  --space-s: 8px;
+  --space-m: 16px;
+  --space-l: 24px;
+  --space-xl: 40px;
+  --space-xxl: 72px;
+  --max: 1080px;
+  --serif: "Fraunces", Georgia, "Times New Roman", serif;
+  --sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 400 1.0625rem/1.6 var(--sans); }
+a { color: var(--primary); text-underline-offset: 3px; }
+a:focus-visible { outline: 3px solid var(--primary); outline-offset: 3px; border-radius: 4px; }
+h1, h2, h3 { font-family: var(--serif); font-weight: 600; line-height: 1.15; margin: 0; }
+.wrap { max-width: var(--max); margin: 0 auto; padding: 0 var(--space-l); }
+
+/* Header */
+.top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-m); padding-top: var(--space-m); padding-bottom: var(--space-m); }
+.brand { display: flex; align-items: center; gap: 12px; font: 600 1.5rem/1 var(--serif); color: var(--ink); text-decoration: none; }
+.brand img { width: 40px; height: 40px; border-radius: 10px; }
+.lang { display: inline-flex; align-items: center; min-height: 48px; padding: 0 var(--space-m); border: 1px solid var(--outline); border-radius: 999px; background: var(--card); color: var(--ink); text-decoration: none; font-size: .95rem; }
+.lang:hover { background: var(--primary-soft); }
+
+/* Hero */
+.hero { position: relative; background: var(--sky); overflow: hidden; }
+.hero-grid { position: relative; z-index: 1; display: grid; gap: var(--space-xl); align-items: center; padding-top: var(--space-l); padding-bottom: var(--space-xxl); }
+.hero h1 { font-size: clamp(2.4rem, 8vw, 4rem); letter-spacing: -0.01em; text-wrap: balance; overflow-wrap: break-word; }
+.subhead { margin: var(--space-m) 0 0; font-size: clamp(1.125rem, 2.6vw, 1.3rem); color: var(--muted); max-width: 30em; }
+.note { margin: var(--space-l) 0 var(--space-m); font-size: .95rem; color: var(--ink); }
+.note span { display: inline-block; padding: 4px 12px; border-radius: 12px; background: var(--accent-soft); }
+.soon { display: inline-flex; align-items: center; min-height: 56px; padding: 0 var(--space-l); border-radius: 16px; background: var(--ink); color: #fffcf5; font-size: 1.05rem; }
+.ridges { position: absolute; left: 0; right: 0; bottom: 0; width: 100%; height: 38%; z-index: 0; }
+.phone { justify-self: center; width: min(78vw, 320px); padding: 10px; border-radius: 44px; background: var(--ink); box-shadow: 0 24px 60px rgba(107, 78, 30, .25); }
+.phone img { display: block; width: 100%; height: auto; border-radius: 34px; }
+
+/* Features */
+section.wrap { padding-top: var(--space-xxl); }
+section.faq { padding-top: var(--space-xl); }
+.nowrap { white-space: nowrap; }
+.cards { display: grid; gap: var(--space-m); }
+.card { background: var(--card); border: 1px solid var(--outline); border-radius: var(--radius-card); padding: var(--space-l); }
+.card h2 { font-size: 1.6rem; margin-bottom: var(--space-s); }
+.card p { margin: 0; color: var(--muted); }
+.card .icon { display: inline-grid; place-items: center; width: 48px; height: 48px; border-radius: 14px; background: var(--primary-soft); color: var(--primary); margin-bottom: var(--space-m); }
+.card .icon svg { width: 26px; height: 26px; }
+.card.alt .icon { background: var(--accent-soft); color: var(--ink); }
+
+/* Early access + FAQ */
+.early { margin: 0 0 var(--space-s); padding: var(--space-l); border-radius: var(--radius-card); background: var(--primary-soft); }
+.faq h2 { font-size: 2rem; margin: var(--space-xl) 0 var(--space-m); }
+.faq h3 { font-size: 1.25rem; margin-top: var(--space-l); }
+.faq p { margin: var(--space-s) 0 0; color: var(--muted); max-width: 40em; }
+
+/* Footer */
+footer { margin-top: var(--space-xxl); padding: var(--space-xl) 0; border-top: 1px solid var(--outline); color: var(--muted); font-size: .95rem; }
+footer p { margin: 0 0 var(--space-s); }
+footer a { display: inline-block; padding: 12px 0; }
+
+@media (min-width: 840px) {
+  .hero-grid { grid-template-columns: 1.15fr 1fr; padding-top: var(--space-xl); }
+  .phone { justify-self: end; margin-right: var(--space-xl); }
+  .cards { grid-template-columns: 1fr 1fr; }
+}
