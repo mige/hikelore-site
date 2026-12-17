@@ -63,6 +63,10 @@ section.faq { padding-top: var(--space-xl); }
 .card { background: var(--card); border: 1px solid var(--outline); border-radius: var(--radius-card); padding: var(--space-l); }
 .card h2 { font-size: 1.6rem; margin-bottom: var(--space-s); }
 .card p { margin: 0; color: var(--muted); }
+.card p + p { margin-top: var(--space-s); }
+.card strong { font-family: var(--serif); font-weight: 600; color: var(--ink); }
+/* Screenshot crop from the real app (720 x 540, 4:3), above the card title. */
+.card .shot { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; object-position: top; border-radius: 16px; border: 1px solid var(--outline); margin-bottom: var(--space-l); background: var(--sky); }
 .card .icon { display: inline-grid; place-items: center; width: 48px; height: 48px; border-radius: 14px; background: var(--primary-soft); color: var(--primary); margin-bottom: var(--space-m); }
 .card .icon svg { width: 26px; height: 26px; }
 .card.alt .icon { background: var(--accent-soft); color: var(--ink); }
