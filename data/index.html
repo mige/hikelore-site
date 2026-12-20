@@ -27,7 +27,8 @@
 
 <h2>Time zones</h2>
 <p>When you import a GPX file, the Hikelore app gives its days and times in the time zone of the place where the hike was. To find that time zone without a network connection, the app contains a coarse map of time zone borders.</p>
-<p><a href="zone_grid.bin.gz">zone_grid.bin.gz</a> (version 1, gzipped binary). A grid of 0.05° cells; each cell holds the time zone (IANA name) that covers most of it. Rows are run-length encoded. The format is described in the app's source, <code>lib/domain/zone_grid.dart</code>.</p>
+<p><a href="zone_grid.bin.gz">zone_grid.bin.gz</a> (version 1, gzipped binary). A grid of 0.05° cells; each cell holds the time zone (IANA name) that covers most of it. Rows are run-length encoded.</p>
+<p>Format (after gunzip, little-endian): the 4 bytes <code>HLTZ</code>, uint32 version (1), uint16 columns, uint16 rows, uint32 byte length of the names, then the IANA zone names as UTF-8 joined by a line feed, then (rows + 1) × uint32 offsets where each row starts in the run data (the last one is its length), then the run data. Each run is two unsigned LEB128 varints: the number of cells and the zone (0 = no zone, i + 1 = name i). The runs of a row cover all its columns. Row 0 starts at 90° N, column 0 at 180° W; a cell is 180 / rows degrees.</p>
 <p>Built from <a href="https://github.com/evansiroky/timezone-boundary-builder">timezone-boundary-builder</a> release 2026f (<code>timezones-1970</code>). Time zone borders © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>. This file is a derived database of OpenStreetMap data. It is made available under the <a href="https://opendatacommons.org/licenses/odbl/1-0/">Open Database License (ODbL) 1.0</a>. You may copy, share and adapt it under the terms of that licence.</p>
 <p>The file contains only time zone names and borders. No location of yours is in it or ever sent: the lookup happens on your phone.</p>
 
