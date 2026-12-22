@@ -110,9 +110,9 @@ footer a { display: inline-block; padding: 12px 0; }
 .guide-text > p:first-child { margin-top: 0; font-size: 1.2rem; }
 .guide-text h2 { font-size: 1.7rem; margin: var(--space-xl) 0 0; text-wrap: balance; }
 .guide-text p, .guide-text ul, .guide-text ol { margin: var(--space-m) 0 0; }
-.guide-text ul, .guide-text ol { padding-left: 1.4em; }
-.guide-text li + li { margin-top: var(--space-s); }
-.guide-text li::marker { color: var(--primary); }
+.guide-text ul, .guide-text ol, .guide-app ol { padding-left: 1.4em; }
+.guide-text li + li, .guide-app li + li { margin-top: var(--space-s); }
+.guide-text li::marker, .guide-app li::marker { color: var(--primary); }
 .guide-text > .guide-row { max-width: none; }
 .guide-shot { margin: var(--space-l) 0 0; }
 .guide-shot img { display: block; width: 100%; height: auto; border-radius: 16px; border: 1px solid var(--outline); }
@@ -120,7 +120,10 @@ footer a { display: inline-block; padding: 12px 0; }
 /* The last block: how the app does it, with the Play badge. */
 .guide-app { display: grid; gap: var(--space-xl); margin-top: var(--space-xl); }
 .guide-app p + .play-badge { margin-top: var(--space-l); }
+.guide-app ol { margin: var(--space-m) 0; color: var(--muted); }
 .guide-app .phone { width: min(70vw, 280px); }
+.guide-shots { display: grid; gap: var(--space-m); }
+.guide-shots img { display: block; width: 100%; height: auto; border-radius: 16px; border: 1px solid var(--outline); }
 .guide-more h2 { font-size: 1.6rem; margin-top: var(--space-xl); }
 .guide-more ul { list-style: none; margin: var(--space-s) 0 0; padding: 0; }
 .guide-more a { display: inline-block; padding: 11px 0; }
@@ -129,4 +132,5 @@ footer a { display: inline-block; padding: 12px 0; }
   .guide-row .guide-shot { margin-top: var(--space-xl); }
   .guide-app { grid-template-columns: 1fr auto; align-items: center; padding: var(--space-xl); }
   .guide-app .phone { margin-right: 0; }
+  .guide-shots { width: 360px; }
 }
