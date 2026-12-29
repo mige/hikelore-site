@@ -1,7 +1,8 @@
 # Hikelore website
 
 Static pages for the Hikelore app, served by GitHub Pages from `main`:
-landing page (`index.html` English, `cs/index.html` Czech), privacy policy and open data (`data/`).
+landing page (`index.html` English, `cs/index.html` Czech), how-to pages (`guides/` English, `cs/navody/` Czech),
+privacy policy and open data (`data/`).
 
 - No scripts, no trackers, no cookies, no external requests. Fonts are self-hosted in `fonts/`
   (Fraunces and Inter, SIL Open Font License 1.1, licence files next to them).

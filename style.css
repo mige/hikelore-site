@@ -40,8 +40,8 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 600; line-height: 1.15; mar
 .top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-m); padding-top: var(--space-m); padding-bottom: var(--space-m); }
 .brand { display: flex; align-items: center; gap: 12px; font: 600 1.5rem/1 var(--serif); color: var(--ink); text-decoration: none; }
 .brand img { width: 40px; height: 40px; border-radius: 10px; }
-.lang { display: inline-flex; align-items: center; min-height: 48px; padding: 0 var(--space-m); border: 1px solid var(--outline); border-radius: 999px; background: var(--card); color: var(--ink); text-decoration: none; font-size: .95rem; }
-.lang:hover { background: var(--primary-soft); }
+.top-link { display: inline-flex; align-items: center; min-height: 48px; padding: 0 var(--space-m); border: 1px solid var(--outline); border-radius: 999px; background: var(--card); color: var(--ink); text-decoration: none; font-size: .95rem; }
+.top-link:hover { background: var(--primary-soft); }
 
 /* Hero */
 .hero { position: relative; background: var(--sky); overflow: hidden; }
@@ -65,7 +65,7 @@ section.faq { padding-top: var(--space-xl); }
 .card h2 { font-size: 1.6rem; margin-bottom: var(--space-s); }
 .card p { margin: 0; color: var(--muted); }
 .card p + p { margin-top: var(--space-s); }
-.card strong { font-family: var(--serif); font-weight: 600; color: var(--ink); }
+.card strong, .guide strong { font-family: var(--serif); font-weight: 600; color: var(--ink); }
 /* Screenshot crop from the real app (720 x 540, 4:3), above the card title. */
 .card .shot { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; object-position: top; border-radius: 16px; border: 1px solid var(--outline); margin-bottom: var(--space-l); background: var(--sky); }
 .card .icon { display: inline-grid; place-items: center; width: 48px; height: 48px; border-radius: 14px; background: var(--primary-soft); color: var(--primary); margin-bottom: var(--space-m); }
@@ -83,6 +83,11 @@ footer { margin-top: var(--space-xxl); padding: var(--space-xl) 0; border-top: 1
 footer p { margin: 0 0 var(--space-s); }
 footer a { display: inline-block; padding: 12px 0; }
 
+/* Short hero: a title and one line, no phone (join, guides) */
+.short-hero .hero-intro { position: relative; z-index: 1; padding-top: var(--space-l); padding-bottom: 136px; }
+.short-hero h1 { font-size: clamp(2.2rem, 7vw, 3.4rem); letter-spacing: -0.01em; text-wrap: balance; max-width: 16em; }
+.short-hero .ridges { height: 120px; }
+
 @media (min-width: 840px) {
   .hero-grid { grid-template-columns: 1.15fr 1fr; padding-top: var(--space-xl); }
   .phone { justify-self: end; margin-right: var(--space-xl); }
@@ -90,9 +95,6 @@ footer a { display: inline-block; padding: 12px 0; }
 }
 
 /* Join the test page (/join/, /cs/join/) */
-.join-hero .join-intro { position: relative; z-index: 1; padding-top: var(--space-l); padding-bottom: 136px; }
-.join-hero h1 { font-size: clamp(2.2rem, 7vw, 3.4rem); letter-spacing: -0.01em; text-wrap: balance; max-width: 16em; }
-.join-hero .ridges { height: 120px; }
 .join { display: grid; gap: var(--space-m); padding-top: var(--space-xl); }
 .join > .card { max-width: 760px; }
 .join .card h2 { font-size: 1.5rem; margin-bottom: var(--space-s); }
@@ -100,4 +102,35 @@ footer a { display: inline-block; padding: 12px 0; }
 .play-card .play-badge { margin-top: var(--space-m); }
 @media (max-width: 480px) {
   .join .card { padding: var(--space-l) 20px; }
+}
+
+/* Guides: one article per page (/guides/, /cs/navody/) */
+.guide { padding-top: var(--space-xl); }
+.guide-text > *, .guide-row > * { max-width: 42rem; }
+.guide-text > p:first-child { margin-top: 0; font-size: 1.2rem; }
+.guide-text h2 { font-size: 1.7rem; margin: var(--space-xl) 0 0; text-wrap: balance; }
+.guide-text p, .guide-text ul, .guide-text ol { margin: var(--space-m) 0 0; }
+.guide-text ul, .guide-text ol, .guide-app ol { padding-left: 1.4em; }
+.guide-text li + li, .guide-app li + li { margin-top: var(--space-s); }
+.guide-text li::marker, .guide-app li::marker { color: var(--primary); }
+.guide-text > .guide-row { max-width: none; }
+.guide-shot { margin: var(--space-l) 0 0; }
+.guide-shot img { display: block; width: 100%; height: auto; border-radius: 16px; border: 1px solid var(--outline); }
+.guide-shot figcaption { margin-top: var(--space-s); color: var(--muted); font-size: .95rem; }
+/* The last block: how the app does it, with the Play badge. */
+.guide-app { display: grid; gap: var(--space-xl); margin-top: var(--space-xl); }
+.guide-app p + .play-badge { margin-top: var(--space-l); }
+.guide-app ol { margin: var(--space-m) 0; color: var(--muted); }
+.guide-app .phone { width: min(70vw, 280px); }
+.guide-shots { display: grid; gap: var(--space-m); }
+.guide-shots img { display: block; width: 100%; height: auto; border-radius: 16px; border: 1px solid var(--outline); }
+.guide-more h2 { font-size: 1.6rem; margin-top: var(--space-xl); }
+.guide-more ul { list-style: none; margin: var(--space-s) 0 0; padding: 0; }
+.guide-more a { display: inline-block; padding: 11px 0; }
+@media (min-width: 840px) {
+  .guide-row { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: var(--space-xl); }
+  .guide-row .guide-shot { margin-top: var(--space-xl); }
+  .guide-app { grid-template-columns: 1fr auto; align-items: center; padding: var(--space-xl); }
+  .guide-app .phone { margin-right: 0; }
+  .guide-shots { width: 360px; }
 }
